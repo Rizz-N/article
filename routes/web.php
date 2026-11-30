@@ -10,6 +10,7 @@ Route::get('/', function () {
 
 $posts = [
     [
+        'id'=>'1',
         'title' => 'Mengenal Teknologi Web Modern',
         'slug' => 'mengenal-teknologi-web-modern',
         'thumb' => 'https://placehold.co/600x400',
@@ -19,6 +20,7 @@ $posts = [
         'content' => 'Konten lengkap artikel teknologi web modern.'
     ],
     [
+        'id'=>'2',
         'title' => 'Belajar Laravel 13',
         'slug' => 'belajar-laravel-13',
         'thumb' => 'https://placehold.co/600x400',
@@ -28,6 +30,7 @@ $posts = [
         'content' => 'Konten lengkap artikel Laravel 13.'
     ],
     [
+        'id'=>'3',
         'title' => 'Mengenal Tailwind CSS',
         'slug' => 'mengenal-tailwind-css',
         'thumb' => 'https://placehold.co/600x400',
@@ -76,10 +79,24 @@ Route::post('/logout', [AuthController::class, 'logout']);
 Route::get('/dashboard', function (){
     return view('dashboard');
 });
+
+// create admin
 Route::get('/dashboard/create', function (){
     return view('create');
 });
+// halaman edit
+Route::get('/dashboard/edit', function () use($posts){
+    return view('edit', compact('posts'));
+});
+// halaman edit artikel
+Route::get('/dashboard/edit/{slug}', function ($slug) use ($posts) {
 
-Route::get('/dashboard/edit', function (){
-    return view('edit');
+    $post = Arr::first($posts, function ($post) use ($slug) {
+        return $post['slug'] === $slug;
+    });
+
+    abort_if(!$post, 404);
+
+    return view('edit-post', compact('post'));
+
 });

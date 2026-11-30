@@ -10,6 +10,8 @@
             :desc="$post['desc']"
             :author="$post['author']"
             :content="$post['content']"
+            :url="'/blogs/' . $post['slug']"
+            buttonText="Read More"
             />
             
         @endforeach

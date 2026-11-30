@@ -6,6 +6,8 @@
     'category',
     'desc',
     'content',
+    'url',
+    'buttonText'
 ])
 
 <div class="border border-gray-200 rounded-xl overflow-hidden
@@ -41,11 +43,11 @@
 
         <!-- Button -->
         <div class="pt-3 border-t border-gray-100">
-            <a href="/blogs/{{ $slug }}"
+            <a href="{{ $url }}"
                class="inline-flex items-center gap-2
                       text-blue-600 font-semibold
                       hover:text-blue-800 transition">
-                Read More
+                {{ $buttonText }}
                 <span>&rarr;</span>
             </a>
         </div>
