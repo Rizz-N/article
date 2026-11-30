@@ -18,7 +18,7 @@
 </head>
 <body>
     <x-sidebar></x-sidebar>
-    <div class="px-12 mt-25" >
+    <div class="ml-70 mt-5" >
         <p>
             {{ $slot }}
         </p>

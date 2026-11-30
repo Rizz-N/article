@@ -71,3 +71,15 @@ Route::get('/dashboard', [AuthController::class, 'dashboard']);
 
 // Logout
 Route::post('/logout', [AuthController::class, 'logout']);
+
+// halaman admin
+Route::get('/dashboard', function (){
+    return view('dashboard');
+});
+Route::get('/dashboard/create', function (){
+    return view('create');
+});
+
+Route::get('/dashboard/edit', function (){
+    return view('edit');
+});

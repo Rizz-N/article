@@ -1,5 +1,5 @@
 
-<div class="bg-indigo-950 w-64 min-h-screen p-5 flex flex-col">
+<div class="bg-indigo-950 w-64 min-h-screen p-5 flex flex-col fixed h-full top-0 left-0">
 
     <!-- Header -->
     <div class="flex items-center gap-3 mb-10 px-2">
@@ -24,36 +24,28 @@
             Menu Utama
         </p>
 
-        <a href="/profile"
+        <a href="/dashboard"
            class="flex items-center gap-3 bg-white
                   text-indigo-950 rounded-lg px-4 py-3
                   font-semibold">
-            <span>👤</span>
+            
             Profile
         </a>
 
-        <a href="/create"
+        <a href="/dashboard/create"
            class="flex items-center gap-3 text-indigo-100
                   hover:bg-indigo-800 rounded-lg px-4 py-3
                   transition">
-            <span>➕</span>
+            
             Create
         </a>
 
-        <a href="/edit"
+        <a href="/dashboard/edit"
            class="flex items-center gap-3 text-indigo-100
                   hover:bg-indigo-800 rounded-lg px-4 py-3
                   transition">
-            <span>✏️</span>
+            
             Edit
-        </a>
-
-        <a href="/view"
-           class="flex items-center gap-3 text-indigo-100
-                  hover:bg-indigo-800 rounded-lg px-4 py-3
-                  transition">
-            <span>👁️</span>
-            View
         </a>
 
     </div>
@@ -68,7 +60,7 @@
                            bg-indigo-800 hover:bg-indigo-700
                            text-white rounded-lg px-4 py-3
                            font-semibold transition">
-                <span>🚪</span>
+                
                 Logout
             </button>
         </form>
