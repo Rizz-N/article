@@ -1,3 +1,5 @@
-<div>
-    <p>ini halaman dashboard</p>
-</div>
+<x-layout-admin>
+    <p>
+        welcome, {{session('username')}}
+    </p>
+</x-layout-admin>

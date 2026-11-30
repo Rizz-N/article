@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Arr;
+use App\Http\Controllers\AuthController;
 
 Route::get('/', function () {
     return view('main');
@@ -58,6 +59,15 @@ Route::get('/blogs/{slug}', function ($slug) use ($posts) {
 Route::get('/about', function () {
     return view('about');
 });
-Route::get('/login', function () {
-    return view('login');
-});
+
+// Halaman login
+Route::get('/login', [AuthController::class, 'index']);
+
+// Proses login
+Route::post('/login', [AuthController::class, 'login']);
+
+// Dashboard
+Route::get('/dashboard', [AuthController::class, 'dashboard']);
+
+// Logout
+Route::post('/logout', [AuthController::class, 'logout']);

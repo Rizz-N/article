@@ -33,10 +33,15 @@
                 Silakan login untuk melanjutkan
             </p>
         </div>
-
+        <!-- error handle -->
+           @if ($errors->has('login'))
+            <div class="bg-red-100 text-red-600 p-3 rounded mb-4">
+                {{ $errors->first('login') }}
+            </div>
+        @endif
         <!-- Form -->
-        <form class="flex flex-col gap-5">
-
+        <form action="/login" method="POST" class="flex flex-col gap-5">
+            @csrf
             <!-- Email -->
             <div class="flex flex-col gap-2">
                 <label class="font-semibold text-gray-700">
@@ -45,12 +50,19 @@
 
                 <input
                     type="text"
+                    name="username"
+                    value="{{ old('username') }}"
                     placeholder="Masukkan username Anda"
                     class="border border-gray-300 rounded-lg
                            px-4 py-3 outline-none
                            focus:ring-2 focus:ring-indigo-600
                            focus:border-indigo-600"
                 >
+                @error('username')
+                    <p class="text-red-500 text-sm mt-1" >
+                        {{ $message }}
+                    </p>
+                @enderror
             </div>
 
             <!-- Password -->
@@ -61,12 +73,18 @@
 
                 <input
                     type="password"
+                    name="password"
                     placeholder="Masukkan password"
                     class="border border-gray-300 rounded-lg
                            px-4 py-3 outline-none
                            focus:ring-2 focus:ring-indigo-600
                            focus:border-indigo-600"
                 >
+                @error('password')
+                    <p class="text-red-500 text-sm mt-1" >
+                        {{ $message }}
+                    </p>
+                @enderror
             </div>
 
             <!-- Forgot Password -->
