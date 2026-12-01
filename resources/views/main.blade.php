@@ -6,7 +6,7 @@
         <div class="relative rounded-2xl overflow-hidden mb-12 bg-indigo-600">
             <div class="absolute inset-0">
                 <!-- Ganti URL di bawah dengan gambar Anda -->
-                <img src="https://images.unsplash.com/photo-1499750310159-5b5b2a8d3b1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Hero Background" class="w-full h-full object-cover opacity-40">
+                <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hero Background" class="w-full h-full object-cover opacity-40">
             </div>
             <div class="relative px-6 py-16 sm:px-12 sm:py-24 lg:px-16 flex flex-col items-center text-center">
                 <span class="inline-block py-1 px-3 rounded-full bg-indigo-500/30 text-indigo-100 text-sm font-semibold mb-4 backdrop-blur-sm border border-indigo-400/30">

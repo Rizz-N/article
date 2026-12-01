@@ -48,52 +48,54 @@
             </div>
         </div>
 
-        <!-- 3. SECTION TIM (Optional tapi bagus untuk About) -->
+        <!-- 3. SECTION TIM -->
         <div class="text-center mb-12">
             <h2 class="text-3xl font-bold text-gray-900 mb-4">Tim di Balik Layar</h2>
             <p class="text-gray-600 max-w-2xl mx-auto">Orang-orang berdedikasi yang bekerja keras untuk menyajikan konten terbaik bagi Anda.</p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            <!-- Anggota Tim 1 -->
+            
+            <!-- Anggota Tim 1 (Satria) -->
             <div class="text-center group">
                 <div class="relative w-40 h-40 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-lg group-hover:border-indigo-100 transition duration-300">
-                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Founder" class="w-full h-full object-cover">
+                    <img src="{{ asset('images/Isat.webp') }}" alt="Satria Ghani Prawira" class="w-full h-full object-cover">
                 </div>
-                <h4 class="text-lg font-bold text-gray-900">Budi Santoso</h4>
+                <h4 class="text-lg font-bold text-gray-900">Satria Ghani Prawira</h4>
                 <p class="text-indigo-600 text-sm font-medium mb-2">Founder & Editor</p>
                 <p class="text-gray-500 text-sm">Pecinta literasi dan teknologi yang ingin berbagi wawasan.</p>
             </div>
 
-            <!-- Anggota Tim 2 -->
+            <!-- Anggota Tim 2 (Muhammad Alfarizi Ishaq) -->
             <div class="text-center group">
                 <div class="relative w-40 h-40 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-lg group-hover:border-indigo-100 transition duration-300">
-                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Writer" class="w-full h-full object-cover">
+                    <img src="{{ asset('images/Aris.jpg') }}" alt="Aris" class="w-full h-full object-cover">
                 </div>
-                <h4 class="text-lg font-bold text-gray-900">Siti Rahma</h4>
+                <h4 class="text-lg font-bold text-gray-900">Muhammad Alfarizi Ishaq</h4>
                 <p class="text-indigo-600 text-sm font-medium mb-2">Content Writer</p>
                 <p class="text-gray-500 text-sm">Suka menulis tentang gaya hidup dan pengembangan diri.</p>
             </div>
 
-            <!-- Anggota Tim 3 -->
+            <!-- Anggota Tim 3 (Martinus Rahmat Pangihutan Parhusip) -->
             <div class="text-center group">
                 <div class="relative w-40 h-40 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-lg group-hover:border-indigo-100 transition duration-300">
-                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Designer" class="w-full h-full object-cover">
+                    <img src="{{ asset('images/Martinus.jpg') }}" alt="Martinus" class="w-full h-full object-cover">
                 </div>
-                <h4 class="text-lg font-bold text-gray-900">Andi Wijaya</h4>
+                <h4 class="text-lg font-bold text-gray-900">Martinus Rahmat Pangihutan Parhusip</h4>
                 <p class="text-indigo-600 text-sm font-medium mb-2">UI/UX Designer</p>
                 <p class="text-gray-500 text-sm">Memastikan setiap artikel nyaman dibaca oleh mata Anda.</p>
             </div>
 
-            <!-- Anggota Tim 4 -->
+            <!-- Anggota Tim 4 (Milanda Nurul Hidayah) -->
             <div class="text-center group">
                 <div class="relative w-40 h-40 mx-auto mb-4 rounded-full overflow-hidden border-4 border-white shadow-lg group-hover:border-indigo-100 transition duration-300">
-                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Marketing" class="w-full h-full object-cover">
+                    <img src="{{ asset('images/Milanda.jpg') }}" alt="Milanda" class="w-full h-full object-cover">
                 </div>
-                <h4 class="text-lg font-bold text-gray-900">Dewi Lestari</h4>
+                <h4 class="text-lg font-bold text-gray-900">Milanda Nurul Hidayah</h4>
                 <p class="text-indigo-600 text-sm font-medium mb-2">Marketing</p>
                 <p class="text-gray-500 text-sm">Menghubungkan artikel kami dengan pembaca yang tepat.</p>
             </div>
+
         </div>
 
     </div>
